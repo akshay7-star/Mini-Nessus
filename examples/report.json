@@ -1,0 +1,33 @@
+{
+  "target": "localhost",
+  "timestamp": "2025-12-07T15:10:29Z",
+  "services": [
+    {
+      "port": 3306,
+      "proto": "tcp",
+      "service": "mysql",
+      "product": "MySQL",
+      "version": "8.0.42",
+      "matched_cpe": null,
+      "cves": []
+    },
+    {
+      "port": 5000,
+      "proto": "tcp",
+      "service": "rtsp",
+      "product": "",
+      "version": "",
+      "matched_cpe": null,
+      "cves": []
+    },
+    {
+      "port": 7000,
+      "proto": "tcp",
+      "service": "rtsp",
+      "product": "",
+      "version": "",
+      "matched_cpe": null,
+      "cves": []
+    }
+  ]
+}

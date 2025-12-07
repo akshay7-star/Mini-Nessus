@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///opt/homebrew/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Sun Dec  7 20:40:11 2025 as: nmap -sV -p 3306,5000,7000 -oX output/last_scan.xml localhost -->
+<nmaprun scanner="nmap" args="nmap -sV -p 3306,5000,7000 -oX output/last_scan.xml localhost" start="1765120211" startstr="Sun Dec  7 20:40:11 2025" version="7.98" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="3" services="3306,5000,7000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="user"/>
+</hostnames>
+</hosthint>
+<host starttime="1765120211" endtime="1765120229"><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="user"/>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="mysql" product="MySQL" version="8.0.42" method="probed" conf="10"><cpe>cpe:/a:mysql:mysql:8.0.42</cpe></service></port>
+<port protocol="tcp" portid="5000"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="rtsp" servicefp="SF-Port5000-TCP:V=7.98%I=7%D=12/7%Time=693598D9%P=arm-apple-darwin24.4.0%r(GetRequest,8E,&quot;HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031721169\r\n\r\n&quot;)%r(RTSPRequest,8E,&quot;RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031721178\r\n\r\n&quot;)%r(HTTPOptions,8E,&quot;HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726188\r\n\r\n&quot;)%r(FourOhFourRequest,8E,&quot;HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726195\r\n\r\n&quot;)%r(SIPOptions,A0,&quot;RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nCSeq:\x2042\x20OPTIONS\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726201\r\n\r\n&quot;);" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="7000"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="rtsp" servicefp="SF-Port7000-TCP:V=7.98%I=7%D=12/7%Time=693598DE%P=arm-apple-darwin24.4.0%r(RTSPRequest,8E,&quot;RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031721162\r\n\r\n&quot;)%r(GetRequest,8E,&quot;HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726167\r\n\r\n&quot;)%r(HTTPOptions,8E,&quot;HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726189\r\n\r\n&quot;)%r(FourOhFourRequest,8E,&quot;HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726195\r\n\r\n&quot;)%r(SIPOptions,A0,&quot;RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/860\.7\.1\r\nCSeq:\x2042\x20OPTIONS\r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2031726201\r\n\r\n&quot;);" method="probed" conf="10"/></port>
+</ports>
+<times srtt="120" rttvar="2156" to="100000"/>
+</host>
+<runstats><finished time="1765120229" timestr="Sun Dec  7 20:40:29 2025" summary="Nmap done at Sun Dec  7 20:40:29 2025; 1 IP address (1 host up) scanned in 18.68 seconds" elapsed="18.68" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
